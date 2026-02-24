@@ -114,7 +114,7 @@ export default function Resources() {
       <ExerciseModal 
         isOpen={!!selectedExercise} 
         onClose={() => setSelectedExercise(null)}
-        title={selectedExercise?.title[lang] || ''}
+        resource={selectedExercise}
         lang={lang}
       />
     </div>
