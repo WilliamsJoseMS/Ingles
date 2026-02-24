@@ -1,0 +1,5 @@
+{
+  "name": "Spanglish Teacher",
+  "description": "A bilingual language learning platform connecting English and Spanish learners.",
+  "requestFramePermissions": ["microphone"]
+}
